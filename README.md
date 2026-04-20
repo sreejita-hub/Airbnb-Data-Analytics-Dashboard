@@ -24,13 +24,6 @@ This project presents an interactive Airbnb dashboard built using Looker Studio 
 * Excel / Google Sheets (Data Cleaning & Preparation)
 
 ---
-
-##  Dashboard Preview
-
-<p align="center">
-  <img src="Airbnb Dashboard.png" alt="Airbnb Dashboard" width="850"/>
-</p>
-
 ---
 
 ##  Key Performance Indicators (KPIs)
